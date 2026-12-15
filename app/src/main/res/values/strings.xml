@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">FatTown - Grasse</string>
+    <string name="back_button">Back</string>
+    <string name="home_subtitle">World Capital of Perfume • Sunniest City in France</string>
+
+    <!-- Categories -->
+    <string name="category_perfumeries">Perfumeries &amp; Craftsmanship</string>
+    <string name="category_restaurants">Restaurants &amp; Gastronomy</string>
+    <string name="category_parks">Parks &amp; Gardens</string>
+    <string name="category_culture">Culture &amp; Heritage</string>
+
+    <!-- 1. Perfumeries -->
+    <string name="place_mip_name">International Perfume Museum (MIP)</string>
+    <string name="place_mip_short">The global history of perfume spanning 4,000 years.</string>
+    <string name="place_mip_full">The only public museum in the world dedicated to the history and techniques of perfumery, listed as UNESCO Intangible Cultural Heritage.</string>
+    <string name="place_mip_address">2 Boulevard du Jeu de Ballon, 06130 Grasse</string>
+
+    <string name="place_fragonard_name">Fragonard Perfumery (Historic Factory)</string>
+    <string name="place_fragonard_short">Guided tours of the production workshops since 1926.</string>
+    <string name="place_fragonard_full">Located in the heart of the Old Town, this historic factory reveals the secrets of distillation, enfleurage, and the craft of the nose.</string>
+    <string name="place_fragonard_address">20 Boulevard Fragonard, 06130 Grasse</string>
+
+    <string name="place_molinard_name">Bastide Molinard</string>
+    <string name="place_molinard_short">Family-owned house founded in 1849 and creation workshop.</string>
+    <string name="place_molinard_full">Discover Baccarat crystal flacons and compose your own bespoke fragrance at a genuine perfume organ.</string>
+    <string name="place_molinard_address">60 Boulevard Victor Hugo, 06130 Grasse</string>
+
+    <string name="place_galimard_name">Galimard Perfumery</string>
+    <string name="place_galimard_short">The oldest perfume house in Grasse (1747).</string>
+    <string name="place_galimard_full">Historic supplier to the court of King Louis XV, Galimard offers free guided tours of its soap factory and fragrance studio.</string>
+    <string name="place_galimard_address">73 Route de Cannes, 06130 Grasse</string>
+
+    <!-- 2. Restaurants -->
+    <string name="place_bastide_name">La Bastide Saint-Antoine</string>
+    <string name="place_bastide_short">Michelin-starred gourmet dining set among olive groves.</string>
+    <string name="place_bastide_full">Chef Jacques Chibois elevates local Provençal produce and aromatic plants in an 18th-century country house overlooking the Bay of Cannes.</string>
+    <string name="place_bastide_address">48 Avenue Henri Dunant, 06130 Grasse</string>
+
+    <string name="place_fassum_name">Lou Fassum</string>
+    <string name="place_fassum_short">Authentic Provençal cuisine and traditional fassum specialty.</string>
+    <string name="place_fassum_full">Located in Plascassier, this restaurant preserves the traditional Grasse recipe of broth-simmered stuffed cabbage in a bucolic setting.</string>
+    <string name="place_fassum_address">381 Route de Plascassier, 06130 Grasse</string>
+
+    <string name="place_cafe_musees_name">Café des Musées</string>
+    <string name="place_cafe_musees_short">Creative Mediterranean cuisine in the historic center.</string>
+    <string name="place_cafe_musees_full">Steps from the MIP, a welcoming bistro renowned for its fresh seasonal ingredients and warm hospitality under the Grasse sun.</string>
+    <string name="place_cafe_musees_address">2 Rue des Moulinets, 06130 Grasse</string>
+
+    <string name="place_bistrot_aires_name">Le Bistrot de la Place aux Aires</string>
+    <string name="place_bistrot_aires_short">Sunny terrace facing the arcades and fountain.</string>
+    <string name="place_bistrot_aires_full">Ideal for a sunny lunch after browsing the Provençal market, serving homemade specialties from Nice and Grasse.</string>
+    <string name="place_bistrot_aires_address">Place aux Aires, 06130 Grasse</string>
+
+    <!-- 3. Parks & Gardens -->
+    <string name="place_jmip_name">MIP Gardens (Mouans-Sartoux)</string>
+    <string name="place_jmip_short">Botanical conservatory of perfume plants.</string>
+    <string name="place_jmip_full">A landscaped park dedicated to cultivating Centifolia rose, grandiflorum jasmine, tuberose, and lavender.</string>
+    <string name="place_jmip_address">979 Chemin des Gourettes, 06370 Mouans-Sartoux</string>
+
+    <string name="place_pauline_name">Princess Pauline Garden</string>
+    <string name="place_pauline_short">Panoramic balcony overlooking the French Riviera.</string>
+    <string name="place_pauline_full">Pauline Bonaparte\'s favorite promenade, offering sweeping views stretching to the Lérins Islands and the Estérel massif.</string>
+    <string name="place_pauline_address">Boulevard Princesse Pauline, 06130 Grasse</string>
+
+    <string name="place_corniche_name">Parc de la Corniche</string>
+    <string name="place_corniche_short">Shaded green space and terraced relaxation areas.</string>
+    <string name="place_corniche_full">A peaceful park laid out in traditional Provençal stone terraces, perfect for enjoying the city\'s exceptional sunshine.</string>
+    <string name="place_corniche_address">Avenue de la Libération, 06130 Grasse</string>
+
+    <string name="place_roquevignon_name">Roquevignon Plateau</string>
+    <string name="place_roquevignon_short">Nature hike high above Grasse.</string>
+    <string name="place_roquevignon_full">A protected natural site featuring marked trails through holm oaks and 360-degree views from the Prealps to the sea.</string>
+    <string name="place_roquevignon_address">Route Napoléon, 06130 Grasse</string>
+
+    <!-- 4. Culture & Heritage -->
+    <string name="place_place_aires_name">Place aux Aires</string>
+    <string name="place_place_aires_short">Historic arcaded square and Provençal market.</string>
+    <string name="place_place_aires_full">The beating heart of the Old Town with its three-tiered fountain and sun-drenched colorful facades.</string>
+    <string name="place_place_aires_address">Place aux Aires, 06130 Grasse</string>
+
+    <string name="place_cathedrale_name">Notre-Dame-du-Puy Cathedral</string>
+    <string name="place_cathedrale_short">12th-century Romanesque building housing three Rubens paintings.</string>
+    <string name="place_cathedrale_full">Overlooking the rooftops of Grasse, this cathedral preserves three major works by Peter Paul Rubens as well as a painting by Fragonard.</string>
+    <string name="place_cathedrale_address">Place du Petit Puy, 06130 Grasse</string>
+
+    <string name="place_villa_fragonard_name">Jean-Honoré Fragonard Villa-Museum</string>
+    <string name="place_villa_fragonard_short">17th-century country house dedicated to the famous Grasse painter.</string>
+    <string name="place_villa_fragonard_full">Surrounded by a garden of palm trees and Mediterranean species, the villa exhibits works by Fragonard and his family.</string>
+    <string name="place_villa_fragonard_address">23 Boulevard Fragonard, 06130 Grasse</string>
+
+    <string name="place_vieille_ville_name">Old Town &amp; Rue Jean Ossola</string>
+    <string name="place_vieille_ville_short">Medieval alleys, artisan workshops, and small squares.</string>
+    <string name="place_vieille_ville_full">Stroll through narrow lanes lined with ochre and pastel facades, fragrance boutiques, and art galleries.</string>
+    <string name="place_vieille_ville_address">Rue Jean Ossola, 06130 Grasse</string>
+
+</resources>
